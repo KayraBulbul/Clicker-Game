@@ -1,0 +1,25 @@
+<!doctype html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clicker Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Clicker Game</h1>
+    <p id="clicks">Clicks: 0</p>
+    <p id="score">Points: 0</p>
+    <button id="clicker-button" onclick="updateScore()">Click me!</button>
+  </div>
+  <div class="shop">
+    <h1>Shop</h1>
+    <button id="upgrade1" onclick="buyUpgrade1()">
+      Buy Click Power Upgrade (Cost: 10 points)
+    </button>
+    <button id="upgrade2" onclick="buyUpgrade2()">
+      Buy Autoclicker Upgrade (Cost: 10 points)
+    </button>
+  </div>
+  <script src="main.js"></script>
+</body>
